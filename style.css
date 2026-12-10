@@ -3,3 +3,6 @@
 
 /* Hide unsupported dialog elements until explicitly opened. */
 dialog:not([open]){display:none}dialog[open]{display:block;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);margin:0;z-index:20}
+
+/* Fixed LED slots and spacing for iOS 12 (no flex gap support). */
+.led{flex:0 0 auto;gap:0}.digit{display:block;flex:0 0 17px;min-width:17px}.digit+.digit{margin-left:5px}
